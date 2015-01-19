@@ -1,0 +1,2 @@
+This document outlines how to load and run Actransfer, and the models outlined in the “The nature and transfer of cognitive skills” paper. Most of the models described in that pa- per take a substantial amount of time to run. However, in all cases it is possible to run a few
+trials to get an impression of how the model operates.
